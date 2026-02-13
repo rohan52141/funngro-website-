@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Funngro</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Funngro<span style="color:var(--secondary-color)">.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html" class="btn btn-secondary"
+                        style="padding: 8px 24px; font-size: 0.9rem;">Login</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section
+        style="min-height: 100vh; display: flex; align-items: center; justify-content: center; padding-top: 80px; background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);">
+        <div class="container text-center">
+            <h1>Join Funngro</h1>
+            <p style="margin-bottom: 3rem;">Select your profile type to get started</p>
+
+            <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
+                <!-- Teen Card -->
+                <div class="card"
+                    style="max-width: 300px; padding: 2rem; cursor: pointer; border: 2px solid transparent;"
+                    onclick="alert('Teen Registration Form coming soon!')">
+                    <div style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <h3>I am a Teen</h3>
+                    <p>I want to earn money, learn skills, and build my portfolio.</p>
+                    <button class="btn btn-primary" style="margin-top: 1rem;">Join as Teen</button>
+                </div>
+
+                <!-- Company Card -->
+                <div class="card"
+                    style="max-width: 300px; padding: 2rem; cursor: pointer; border: 2px solid transparent;"
+                    onclick="alert('Company Registration Form coming soon!')">
+                    <div style="font-size: 3rem; color: var(--secondary-color); margin-bottom: 1rem;">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <h3>I am a Company</h3>
+                    <p>I want to hire smart teens for projects and internships.</p>
+                    <button class="btn btn-accent" style="margin-top: 1rem;">Hire Teens</button>
+                </div>
+            </div>
+
+            <p style="margin-top: 2rem;">Already have an account? <a href="login.html" class="highlight">Login</a></p>
+        </div>
+    </section>
+</body>
+
+</html>
